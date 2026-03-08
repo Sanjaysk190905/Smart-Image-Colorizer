@@ -1,0 +1,7 @@
+*.caffemodel
+*.h5
+*.pth
+*.pt
+*.pkl
+dataset/
+models/
